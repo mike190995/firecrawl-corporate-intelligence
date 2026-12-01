@@ -1,0 +1,41 @@
+{
+  "companies": [
+    {
+      "name": "Apex Logistics & Freight Ltd",
+      "domain": "https://apex-logistics.example.com",
+      "industry": "Logistics & Maritime",
+      "country": "Trinidad & Tobago",
+      "location": "Port of Spain",
+      "brand_keywords": ["Apex Marine", "Apex Customs"]
+    },
+    {
+      "name": "Caribbean Cloud Dynamics",
+      "domain": "https://caribbeancloud.example.com",
+      "industry": "Information Technology",
+      "country": "Trinidad & Tobago",
+      "location": "Chaguanas",
+      "brand_keywords": ["CCD Cloud", "Caribbean Cyber"]
+    },
+    {
+      "name": "Trident Industrial Engineering",
+      "domain": "https://trident-industrial.example.com",
+      "industry": "Industrial & Energy",
+      "country": "Trinidad & Tobago",
+      "location": "San Fernando"
+    },
+    {
+      "name": "Solaria Clean Energy Systems",
+      "domain": "https://solaria-energy.example.com",
+      "industry": "Renewable Energy",
+      "country": "Trinidad & Tobago",
+      "location": "Tunapuna"
+    },
+    {
+      "name": "Horizon Medical Diagnostics",
+      "domain": "https://horizon-diagnostics.example.com",
+      "industry": "Healthcare & Wellness",
+      "country": "Trinidad & Tobago",
+      "location": "Arima"
+    }
+  ]
+}

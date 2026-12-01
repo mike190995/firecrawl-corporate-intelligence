@@ -1,0 +1,26 @@
+# Environment variables
+.env
+*.env
+!.env.example
+
+# Caches & Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.firecrawl_cache/
+.pytest_cache/
+
+# Scraped production data & leads (strictly prevent data leakage)
+*.csv
+!sample_*.csv
+*.json
+!sample_*.json
+dashboard.html
+leads_dashboard.html
+index.html
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
